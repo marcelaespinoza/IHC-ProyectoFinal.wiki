@@ -1,16 +1,16 @@
 # Manual de instalación y despliegue Ball ball revolutionx
-Proyecto final del curso de Interacción Humano Computador
-
-Integrantes:
-- Marcela Espinoza
-- Hans Mendoza
-- Jose Wong
+Este presente proyecto está abierto a futuras mejoras y colaboraciones para perfeccionar la experiencia inmersiva y funcional. Por ello a continuación se detalla el plan para poder ejecutarlo en unity. 
 
 ## Requesitos previos 
 Para este proyecto es necesario contar con la versión 2022.3.23f1 de unity
-Así, se debe crear una escena 
-
-
-Para la ejecución de este programa es necesario instalar previamente el asset de Meta Interaction SDK desde el asset store de unity 
+Así, se debe crear una escena 3D definir un nombre adecuado y organización a la que pertenecerá. Luego, se debe instalar el asset de Meta Interaction SDK desde el asset store de unity.
 ## Importación
+Con los requisitos previos instalados, es posible ahora importar el paquete 
 ## Build settings
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/42a314b2-43c6-4296-a2ec-538b791440ab)
+
